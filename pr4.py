@@ -15,8 +15,6 @@ while True:
     print()
 
     choice = int(input("Please enter your Choice:- "))
-
-   https://drive.google.com/file/d/1yK1NPdri9cjHpKLE6Idf9tDUlLW4uoS7/view?usp=sharing
     
     if choice == 1:
         print()
